@@ -50,5 +50,6 @@ if [[ "$distro" == "arch" ]]; then
   install_packs "$distro" "$env"
   install_dotfiles
   echo "Installing dotfiles"
-  sudo ".$HOME/dotfiles/install.sh"
+  chmod +x "$HOME/dotfiles/install.sh"
+  "$HOME/dotfiles/install.sh"
 fi

@@ -1,0 +1,3 @@
+nerdfetch
+rose-pine-cursor
+zen-browser-bin
